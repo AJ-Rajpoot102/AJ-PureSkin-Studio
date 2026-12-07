@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+/* Shared responsive foundations. Contain content, not the page viewport. */
+html { scroll-padding-top: 6rem; }
+body { overflow-wrap: break-word; }
+.store-content :where(.grid, .flex) > * { min-width: 0; }
+.store-content :where(input, select, textarea) { max-width: 100%; }
+:where(a, button, input, select, textarea):focus-visible {
+  outline: 2px solid #047857;
+  outline-offset: 3px;
+}
+@media (max-width: 639px) {
+  .store-content :where(input:not([type="checkbox"]):not([type="radio"]):not([type="file"]), select, textarea) { font-size: 16px; }
+  footer a { display: inline-block; padding-block: 0.25rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.store-hero-description-compact { display: none; }
+
+/* Use the width of a rotated device without requiring desktop-height space. */
+@media (orientation: landscape) and (min-width: 480px) and (max-height: 600px) {
+  html { scroll-padding-top: 4.5rem; }
+  .store-shell {
+    padding-left: max(1rem, env(safe-area-inset-left));
+    padding-right: max(1rem, env(safe-area-inset-right));
+  }
+  .store-header-row {
+    height: 3.5rem;
+    padding-left: max(1rem, env(safe-area-inset-left));
+    padding-right: max(1rem, env(safe-area-inset-right));
+  }
+  .store-tagline { display: none; }
+  .store-content { padding-block: 1rem; }
+  .store-mobile-menu {
+    max-height: calc(100dvh - 3.5rem);
+    padding: 0.75rem max(1rem, env(safe-area-inset-right)) max(0.75rem, env(safe-area-inset-bottom)) max(1rem, env(safe-area-inset-left));
+    overscroll-behavior: contain;
+  }
+  .store-mobile-links { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.5rem; }
+  .store-mobile-account { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.5rem; }
+  .store-hero-grid { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 1.5rem; padding: 1.25rem; }
+  .store-hero-copy { text-align: left; }
+  .store-hero-badge { display: none; }
+  .store-hero-title { margin-top: 0; font-size: clamp(1.625rem, 3.8vw, 2.5rem); line-height: 1.12; }
+  .store-hero-description { margin: 0.75rem 0 0; font-size: 0.875rem; line-height: 1.5; }
+  .store-hero-description-full { display: none; }
+  .store-hero-description-compact { display: inline; }
+  .store-hero-actions { flex-direction: row; flex-wrap: wrap; justify-content: flex-start; gap: 0.5rem; margin-top: 1rem; }
+  .store-hero-actions > a { min-height: 2.75rem; padding: 0.625rem 1rem; }
+  .store-hero-image { max-width: min(100%, 16rem, calc(100svh - 8rem)); }
+  .store-hero-image-frame { aspect-ratio: 1; }
+  .store-hero-image img { padding: 0.75rem; }
+  .store-hero-benefits { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; padding: 1rem 1.25rem; }
+  .store-auth-content { min-height: 0; align-items: flex-start; padding-block: 1.5rem; }
+}
+
+@media (orientation: landscape) and (min-width: 480px) and (max-width: 700px) and (max-height: 600px) {
+  .store-hero-actions > a { padding-inline: 0.75rem; font-size: 0.8125rem; }
+}

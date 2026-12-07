@@ -1,0 +1,268 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+enum Role {
+  USER
+  ADMIN
+}
+
+enum PaymentMethod {
+  COD
+  EASYPAISA
+}
+
+enum PaymentStatus {
+  PENDING
+  VERIFIED
+  REJECTED
+}
+
+enum OrderStatus {
+  PENDING
+  CONFIRMED
+  SHIPPED
+  DELIVERED
+  RETURNED
+  CANCELLED
+}
+
+model User {
+  id           String  @id @default(uuid())
+  name         String?
+  email        String  @unique
+  phone        String?
+  passwordHash String?
+  role         Role    @default(USER)
+
+  // NextAuth fields
+  emailVerified DateTime?
+  image         String?
+
+  // NextAuth relations
+  accounts Account[]
+  sessions Session[]
+
+  // Your relations
+  addresses Address[]
+  cartItems CartItem[]
+  orders    Order[]
+  reviews   Review[] // reviews written by this user (buyer)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Address {
+  id     String @id @default(uuid())
+  user   User   @relation(fields: [userId], references: [id])
+  userId String
+
+  fullName   String
+  phone      String
+  city       String
+  street     String
+  postalCode String?
+  notes      String?
+
+  createdAt DateTime @default(now())
+}
+
+model Product {
+  id          String   @id @default(uuid())
+  title       String
+  description String
+  price       Int // PKR as integer (e.g. 1500 = Rs. 1500)
+  stock       Int      @default(0)
+  isFeatured  Boolean  @default(false)
+  tags        String[] // up to 10 tags in UI, DB allows array
+
+  images     ProductImage[]
+  orderItems OrderItem[]
+  cartItems  CartItem[]
+  reviews    Review[] // reviews for this product
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model ProductImage {
+  id        String  @id @default(uuid())
+  product   Product @relation(fields: [productId], references: [id])
+  productId String
+
+  url String
+
+  createdAt DateTime @default(now())
+}
+
+model CartItem {
+  id     String @id @default(uuid())
+  user   User   @relation(fields: [userId], references: [id])
+  userId String
+
+  product   Product @relation(fields: [productId], references: [id])
+  productId String
+
+  quantity Int @default(1)
+
+  createdAt DateTime @default(now())
+
+  @@unique([userId, productId]) // one cart row per product per user
+}
+
+// model Order {
+//   id     String @id @default(uuid())
+//   user   User   @relation(fields: [userId], references: [id])
+//   userId String
+
+//   addressJson Json // snapshot of address at order time
+//   totalAmount Int
+
+//   paymentMethod PaymentMethod
+//   paymentStatus PaymentStatus @default(PENDING)
+//   receiptUrl    String? // EasyPaisa screenshot URL
+
+//   status OrderStatus @default(PENDING)
+
+//   items   OrderItem[]
+//   reviews Review[] // reviews associated with this order (after delivery)
+
+//   createdAt DateTime @default(now())
+// }
+model Order {
+  id     String @id @default(uuid())
+
+  user   User?   @relation(fields: [userId], references: [id])
+  userId String?
+
+  // ✅ guest info
+  customerName  String?
+  customerPhone String?
+  customerEmail String?
+
+  addressJson Json
+  totalAmount Int
+
+  paymentMethod PaymentMethod
+  paymentStatus PaymentStatus @default(PENDING)
+  receiptUrl    String?
+
+  status OrderStatus @default(PENDING)
+
+  items   OrderItem[]
+  reviews Review[]
+
+  createdAt DateTime @default(now())
+}
+
+
+model OrderItem {
+  id      String @id @default(uuid())
+  order   Order  @relation(fields: [orderId], references: [id])
+  orderId String
+
+  product   Product @relation(fields: [productId], references: [id])
+  productId String
+
+  title    String // snapshot
+  price    Int // snapshot
+  quantity Int
+
+  createdAt DateTime @default(now())
+}
+
+/// Product review by a user (buyer)
+model Review {
+  id     String @id @default(uuid())
+  user   User   @relation(fields: [userId], references: [id])
+  userId String
+
+  product   Product @relation(fields: [productId], references: [id])
+  productId String
+
+  // Optionally link to a specific order (only allow review after delivery)
+  order   Order?  @relation(fields: [orderId], references: [id])
+  orderId String?
+
+  rating  Int // 1–5 (enforce range in app logic)
+  comment String?
+
+  images ReviewImage[]
+
+  createdAt DateTime @default(now())
+
+  // One review per user per product (like Daraz)
+  @@unique([userId, productId])
+}
+
+/// Images that the user uploads with their review (delivered product photos)
+model ReviewImage {
+  id       String @id @default(uuid())
+  review   Review @relation(fields: [reviewId], references: [id])
+  reviewId String
+
+  url String
+
+  createdAt DateTime @default(now())
+}
+
+model Account {
+  id                String  @id @default(cuid())
+  userId            String
+  type              String
+  provider          String
+  providerAccountId String
+  refresh_token     String? @db.Text
+  access_token      String? @db.Text
+  expires_at        Int?
+  token_type        String?
+  scope             String?
+  id_token          String? @db.Text
+  session_state     String?
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([provider, providerAccountId])
+}
+
+model Session {
+  id           String   @id @default(cuid())
+  sessionToken String   @unique
+  userId       String
+  expires      DateTime
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model VerificationToken {
+  identifier String
+  token      String   @unique
+  expires    DateTime
+
+  @@unique([identifier, token])
+}
+
+// Contact submissions are private; only authenticated store admins can read them.
+model ContactMessage {
+  id           String   @id @default(cuid())
+  submissionId String   @unique
+  name         String   @db.VarChar(100)
+  email        String   @db.VarChar(254)
+  whatsapp     String?  @db.VarChar(32)
+  message      String   @db.VarChar(5000)
+  isRead       Boolean  @default(false)
+  emailStatus  String   @default("NOT_CONFIGURED") @db.VarChar(20)
+  emailSentAt  DateTime?
+  createdAt    DateTime @default(now())
+
+  @@index([createdAt, id])
+  @@index([isRead, createdAt])
+  @@index([email, createdAt])
+}
