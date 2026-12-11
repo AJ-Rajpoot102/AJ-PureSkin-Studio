@@ -1,4 +1,4 @@
-# Ecommerce Store — student template by Salman Khan
+# Softskin.store — student template by Salman Khan
 
 A Next.js ecommerce starter with products, a cart, guest and signed-in checkout, an admin dashboard, and a private contact inbox. Each student uses **their own repository, Supabase project, administrator, and hosting account**. Cloning the code does not copy another store’s database, passwords, products, or uploaded images.
 

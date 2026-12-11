@@ -594,7 +594,7 @@ export default function CheckoutPage() {
             {hasStockIssues && <div role="alert" className="mt-4 rounded-xl border border-red-200 bg-red-50 p-3 text-sm text-red-800"><p className="font-semibold">Some items cannot be ordered.</p><ul className="mt-2 list-inside list-disc space-y-2">{cartItems.filter(item => getStockIssue(item.product.stock, item.quantity)).map(item => <li key={item.id}>{item.product.title}: {getStockIssue(item.product.stock, item.quantity)}</li>)}</ul><a href="/cart" className="mt-3 inline-flex min-h-11 items-center font-semibold underline">Return to cart to remove or update these items</a></div>}
             {!cartLoading && cartItems.length === 0 && (
               <p className="mt-3 text-[11px] text-slate-600 sm:text-xs">
-                Your cart is empty. Add some bags then come back here to checkout.
+                Your cart is empty. Add some products, then come back here to checkout.
               </p>
             )}
 

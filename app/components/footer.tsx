@@ -5,7 +5,7 @@ import Link from "next/link";
 import { FaFacebook, FaInstagram, FaWhatsapp } from "react-icons/fa";
 import { FaTiktok } from "react-icons/fa6";
 
-// ✅ Ecommerce Store contact (Pakistan)
+// ✅ Softskin.store contact (Pakistan)
 const DISPLAY_PHONE = storeConfig.phone;
 const WHATSAPP_NUMBER = storeConfig.whatsapp; // demo phone in international format (no +)
 const WHATSAPP_LINK = `https://wa.me/${WHATSAPP_NUMBER}`;
@@ -34,11 +34,10 @@ export function Footer() {
           {/* Brand */}
           <div className="space-y-3">
             <p className="text-lg font-extrabold tracking-tight text-slate-900">
-              Ecommerce <span className="text-slate-500">Store</span>
+              Softskin.store
             </p>
             <p className="max-w-sm text-sm leading-relaxed text-slate-600">
-              Premium essentials with simple shopping — trusted orders, clear communication,
-              and fast support across Pakistan.
+              Skincare and self-care essentials, with clear product details, order updates, and support across Pakistan.
             </p>
 
             {/* Social */}
@@ -165,7 +164,7 @@ export function Footer() {
       {/* Bottom bar */}
       <div className="border-t border-slate-200/70 bg-white/50">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-4 py-4 text-xs text-slate-500 text-center sm:flex-row sm:px-6 sm:text-left lg:px-8">
-          <p>© {new Date().getFullYear()} Ecommerce Store. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Softskin.store. All rights reserved.</p>
           <p className="text-center">
             Built by{" "}
             <a

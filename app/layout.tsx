@@ -9,45 +9,44 @@ export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
   title: {
-    default: "Ecommerce Store",
-    template: "%s • Ecommerce Store",
+    default: "Softskin.store",
+    template: "%s • Softskin.store",
   },
-  description: "Ecommerce Store — premium essentials, simple shopping.",
-  applicationName: "Ecommerce Store",
+  description: "Softskin.store — skincare and self-care essentials for your everyday routine.",
+  applicationName: "Softskin.store",
   keywords: [
-    "Ecommerce Store",
-    "Ecommerce Store",
-    "Bags",
-    "Backpacks",
-    "Wallets",
-    "Ecommerce",
+    "Softskin.store",
+    "skincare",
+    "skin care Pakistan",
+    "self-care",
+    "beauty products Pakistan",
+    "Pakistan skincare store",
     "Pakistan",
-    "Online Store",
+    "online store",
   ],
   metadataBase: siteUrl(process.env.NEXT_PUBLIC_SITE_URL), // change to your real domain later
   icons: {
-    icon: "/favicon.ico",
-    shortcut: "/favicon.ico",
-    apple: "/apple-touch-icon.png", // optional (add in /public if you want)
+    icon: "/favicon.svg",
+    shortcut: "/favicon.svg",
   },
   openGraph: {
-    title: "Ecommerce Store",
-    description: "Ecommerce Store — premium essentials, simple shopping.",
+    title: "Softskin.store",
+    description: "Softskin.store — skincare and self-care essentials for your everyday routine.",
     type: "website",
-    siteName: "Ecommerce Store",
+    siteName: "Softskin.store",
     images: [
       {
         url: "/og.png", // optional (add in /public if you want)
         width: 1200,
         height: 630,
-        alt: "Ecommerce Store",
+        alt: "Softskin.store",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Ecommerce Store",
-    description: "Ecommerce Store — premium essentials, simple shopping.",
+    title: "Softskin.store",
+    description: "Softskin.store — skincare and self-care essentials for your everyday routine.",
     images: ["/og.png"], // optional
   },
 };

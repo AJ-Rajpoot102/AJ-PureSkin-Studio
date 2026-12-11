@@ -92,7 +92,7 @@
 //                   Your cart
 //                 </h1>
 //                 <p className="text-xs text-slate-600 sm:text-sm">
-//                   Review your bags before checkout. COD & EasyPaisa available in
+//                   Review your items before checkout. COD & EasyPaisa available in
 //                   Pakistan.
 //                 </p>
 //               </div>
@@ -119,7 +119,7 @@
 //                   Your cart is empty
 //                 </p>
 //                 <p className="max-w-sm text-xs text-slate-600 sm:text-sm">
-//                   Explore the collection and add your favorite bags to cart.
+//                   Explore the collection and add your favorite products to your cart.
 //                 </p>
 //               </div>
 
@@ -128,7 +128,7 @@
 //                 className="inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-slate-900 to-slate-700 px-6 py-2.5 text-xs font-semibold text-white shadow-sm transition-all hover:from-slate-800 hover:to-slate-600 hover:shadow-md active:scale-[0.98] sm:text-sm"
 //               >
 //                 <HiOutlineShoppingBag className="h-4 w-4" />
-//                 <span>Shop bags</span>
+//                 <span>Shop skincare</span>
 //               </Link>
 //             </div>
 //           ) : (

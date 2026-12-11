@@ -27,7 +27,7 @@ export function AdminDashboardClient({ email }: Props) {
   return (
     <main className="space-y-6">
       <section className="relative overflow-hidden rounded-3xl border border-slate-200/70 bg-white/70 p-5 shadow-sm backdrop-blur sm:p-6">
-        {/* soft background (Ecommerce Store style) */}
+        {/* soft background (Softskin.store style) */}
         <div className="pointer-events-none absolute inset-0">
           <div className="absolute -left-24 -top-24 h-72 w-72 rounded-full bg-slate-200/50 blur-3xl" />
           <div className="absolute -right-24 -bottom-24 h-72 w-72 rounded-full bg-emerald-200/40 blur-3xl" />
@@ -48,7 +48,7 @@ export function AdminDashboardClient({ email }: Props) {
             <div className="space-y-1">
               <div className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white/70 px-3 py-1 text-xs font-semibold text-slate-700 shadow-sm backdrop-blur">
                 <HiOutlineSparkles className="h-4 w-4" />
-                <span>Ecommerce Store · Admin</span>
+                <span>Softskin.store · Admin</span>
               </div>
 
               <h1 className="text-xl font-extrabold tracking-tight text-slate-900 sm:text-2xl">
@@ -82,7 +82,7 @@ export function AdminDashboardClient({ email }: Props) {
               href="/admin/products/new"
               title="Add new product"
               subtitle="Create a new product with images & tags."
-              desc="Use this to list a new product on Ecommerce Store."
+              desc="Use this to list a new product on Softskin.store."
               icon={<FaPlusCircle className="h-4 w-4" />}
               badge="Create"
               accent="emerald"

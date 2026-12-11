@@ -9,7 +9,7 @@ export async function GET() {
 
     return NextResponse.json({
       status: "ok",
-      message: "Citizen Cart API is working",
+      message: "Softskin.store API is working",
       productCount,
     });
   } catch (error) {

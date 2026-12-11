@@ -34,7 +34,7 @@ export function ProductsToolbar({
           value={search}
           onChange={(e) => setSearch(e.target.value)}
           aria-label="Search products"
-          placeholder="Search bags..."
+          placeholder="Search skincare..."
           className="w-full rounded-full border border-slate-200 bg-white/70 py-2 pl-9 pr-4 text-sm outline-none focus:border-emerald-500"
         />
       </div>

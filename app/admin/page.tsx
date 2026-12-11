@@ -79,7 +79,7 @@
 //             </div>
 //           </div>
 //           <p className="text-xs text-slate-600">
-//             Use this whenever you want to list a new item on Citizen Cart.
+//             Use this whenever you want to list a new item on Softskin.store.
 //           </p>
 //         </Link>
 

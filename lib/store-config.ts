@@ -1,8 +1,8 @@
 // Modified for the independent student store template.
 // Public information only. Never put passwords or private keys here.
 export const storeConfig = {
-  name: "Ecommerce Store",
-  email: "hello@example.com",
+  name: "Softskin.store",
+  email: "ajpureskinstudio@gmail.com",
   phone: "s01932830198 (demo only)",
   // Replace with your own international number, digits only, before using WhatsApp.
   whatsapp: "00000000000",

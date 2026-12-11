@@ -40,7 +40,7 @@ export async function GET(_req: Request, context: RouteContext) {
     y -= size + 6;
   };
 
-  draw("Ecommerce Store — Order Invoice", 16, true);
+  draw("Softskin.store — Order Invoice", 16, true);
   y -= 6;
 
   draw(`Order ID: ${order.id}`, 11, true);

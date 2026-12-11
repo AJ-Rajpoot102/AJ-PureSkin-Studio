@@ -68,11 +68,11 @@
 //             </span>
 //             <div>
 //               <h1 className="text-lg font-extrabold tracking-tight text-slate-900 sm:text-xl">
-//                 All bags
+//                 All products
 //               </h1>
 //               <p className="text-xs text-slate-600 sm:text-sm">
-//                 Explore Ecommerce Store — premium everyday styles, trusted delivery,
-//                 and easy checkout.
+//                 Explore Softskin.store for skincare and self-care essentials,
+//                 with clear product details and easy checkout.
 //               </p>
 //             </div>
 //           </div>
@@ -83,7 +83,7 @@
 //               <span className="font-semibold text-emerald-700">
 //                 {plainProducts.length}
 //               </span>{" "}
-//               bags
+//               products
 //             </p>
 //           )}
 //         </div>
@@ -92,7 +92,7 @@
 //           {/* ✅ hide tag keywords + category filters on products page */}
 //           <ProductsGrid
 //             products={plainProducts}
-//             title="All Bags"
+//             title="All products"
 //             showCategories={false}
 //           />
 //         </div>
@@ -172,11 +172,10 @@ export default async function ProductsPage() {
             </span>
             <div>
               <h1 className="text-lg font-extrabold tracking-tight text-slate-900 sm:text-xl">
-                All bags
+                All products
               </h1>
               <p className="text-xs text-slate-600 sm:text-sm">
-                Explore Ecommerce Store — premium everyday styles, trusted delivery,
-                and easy checkout.
+                Explore Softskin.store for skincare and self-care essentials, clear product details, and easy checkout.
               </p>
             </div>
           </div>
@@ -187,7 +186,7 @@ export default async function ProductsPage() {
               <span className="font-semibold text-emerald-700">
                 {plainProducts.length}
               </span>{" "}
-              bags
+              products
             </p>
           )}
         </div>

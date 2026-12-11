@@ -49,7 +49,7 @@ export default async function AdminProductsPage() {
   return (
     <main className="space-y-6">
       <section className="relative overflow-hidden rounded-3xl border border-slate-200/70 bg-white/70 p-5 shadow-sm backdrop-blur sm:p-6">
-        {/* soft background (Ecommerce Store palette) */}
+        {/* soft background (Softskin.store palette) */}
         <div className="pointer-events-none absolute inset-0">
           <div className="absolute -left-24 -top-24 h-72 w-72 rounded-full bg-slate-200/50 blur-3xl" />
           <div className="absolute -right-24 -bottom-24 h-72 w-72 rounded-full bg-emerald-200/40 blur-3xl" />
@@ -67,7 +67,7 @@ export default async function AdminProductsPage() {
                 Products
               </h1>
               <p className="text-xs text-slate-600 sm:text-sm">
-                Manage Ecommerce Store — images, stock, pricing, tags, and featured items.
+                Manage Softskin.store — images, stock, pricing, tags, and featured items.
               </p>
             </div>
           </div>
