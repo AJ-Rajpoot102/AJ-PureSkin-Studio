@@ -7,7 +7,7 @@ import { FaFacebook, FaInstagram, FaWhatsapp } from "react-icons/fa";
 
 // ✅ Softskin.store contact (Pakistan)
 const DISPLAY_PHONE = storeConfig.phone;
-const WHATSAPP_NUMBER = storeConfig.whatsapp; // demo phone in international format (no +)
+const WHATSAPP_NUMBER = storeConfig.whatsapp; // international format, digits only
 const WHATSAPP_LINK = `https://wa.me/${WHATSAPP_NUMBER}`;
 
 const EMAIL = storeConfig.email;
@@ -65,8 +65,6 @@ export function Footer() {
                 >
                   <FaInstagram className="h-4 w-4" />
                 </a>
-
-            </a>
 
                 <a
                   href={WHATSAPP_LINK}
@@ -174,3 +172,4 @@ export function Footer() {
     </footer>
   );
 }
+
