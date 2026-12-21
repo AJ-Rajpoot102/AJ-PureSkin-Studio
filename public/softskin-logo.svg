@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <image href="/softskin-logo.png" width="512" height="512" />
+  <rect x="62" y="278" width="388" height="78" fill="#fff" />
+  <text x="256" y="337" text-anchor="middle" textLength="340" lengthAdjust="spacingAndGlyphs"
+    font-family="Georgia, 'Times New Roman', serif" font-size="44" font-style="italic"
+    fill="#e82d8a">Softskin.store</text>
+</svg>
