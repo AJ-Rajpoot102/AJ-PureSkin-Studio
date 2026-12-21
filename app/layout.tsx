@@ -26,8 +26,8 @@ export const metadata: Metadata = {
   ],
   metadataBase: siteUrl(process.env.NEXT_PUBLIC_SITE_URL), // change to your real domain later
   icons: {
-    icon: "/softskin-logo.png",
-    shortcut: "/softskin-logo.png",
+    icon: "/softskin-logo.svg",
+    shortcut: "/softskin-logo.svg",
   },
   openGraph: {
     title: "AJ Pureskin Studio | Softskin.store",
