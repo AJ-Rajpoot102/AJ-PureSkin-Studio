@@ -35,7 +35,7 @@ export function Hero() {
         </div>
         <div className="store-hero-image mx-auto w-full max-w-[280px] sm:max-w-sm lg:max-w-md">
           <div className="store-hero-image-frame relative aspect-[4/3] overflow-hidden rounded-2xl border border-white bg-white/70 shadow-sm sm:aspect-square sm:rounded-3xl">
-            <Image src="/softskin-logo.png" alt="AJ Pureskin Studio beauty and skincare logo" fill priority sizes="(min-width: 1024px) 40vw, (min-width: 600px) and (max-height: 600px) and (orientation: landscape) 32vw, (min-width: 640px) 384px, 280px" className="object-contain p-2 sm:p-4" />
+            <Image src="/softskin-logo.svg" alt="AJ Pureskin Studio beauty and skincare logo" fill priority sizes="(min-width: 1024px) 40vw, (min-width: 600px) and (max-height: 600px) and (orientation: landscape) 32vw, (min-width: 640px) 384px, 280px" className="object-contain p-2 sm:p-4" />
           </div>
         </div>
       </div>
