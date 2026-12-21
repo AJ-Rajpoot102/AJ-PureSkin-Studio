@@ -26,7 +26,7 @@ const EASE_IN_OUT: [number, number, number, number] = [0.65, 0, 0.35, 1];
 const BRAND = {
   name: "Softskin.store",
   tagline: "Beauty, skincare & everyday care",
-  logoSrc: "/softskin-logo.png", // ✅ place in /public
+  logoSrc: "/softskin-logo.svg", // ✅ place in /public
 };
 
 export default function RegisterPage() {
