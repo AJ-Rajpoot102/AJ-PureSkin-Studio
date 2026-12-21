@@ -95,7 +95,7 @@ function LoginPageInner() {
               <div className="flex items-center gap-3">
                 <div className="relative h-11 w-11 overflow-hidden rounded-2xl border border-white/10 bg-white/5">
                   <Image
-                    src="/softskin-logo.png"
+                    src="/softskin-logo.svg"
                     alt="Softskin.store"
                     fill
                     className="object-contain p-2"
@@ -181,7 +181,7 @@ function LoginPageInner() {
                 <div className="flex items-center gap-3">
                   <div className="relative h-11 w-11 overflow-hidden rounded-2xl border border-slate-200 bg-white">
                     <Image
-                      src="/softskin-logo.png"
+                      src="/softskin-logo.svg"
                       alt="Softskin.store"
                       fill
                       className="object-contain p-2"
