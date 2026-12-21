@@ -51,7 +51,7 @@ export default function AboutPage() {
         {/* soft background */}
         <div className="pointer-events-none absolute inset-0">
           <div className="absolute -left-24 -top-24 h-72 w-72 rounded-full bg-slate-200/50 blur-3xl" />
-          <div className="absolute -right-24 -bottom-24 h-72 w-72 rounded-full bg-emerald-200/40 blur-3xl" />
+          <div className="absolute -right-24 -bottom-24 h-72 w-72 rounded-full bg-pink-200/40 blur-3xl" />
           <div className="absolute inset-0 bg-gradient-to-br from-white via-white/60 to-slate-50/60" />
         </div>
 
@@ -65,7 +65,7 @@ export default function AboutPage() {
               <span className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-slate-900/5 text-slate-900 shadow-sm">
                 <HiSparkles className="h-5 w-5" />
               </span>
-              <p className="text-[11px] font-semibold uppercase tracking-wide text-emerald-700">
+              <p className="text-[11px] font-semibold uppercase tracking-wide text-pink-700">
                 Our story
               </p>
             </motion.div>
@@ -74,35 +74,35 @@ export default function AboutPage() {
               variants={cardVariant}
               className="mb-3 text-3xl font-extrabold tracking-tight text-slate-900"
             >
-              About <span className="text-slate-900">Softskin.store</span>
+              About <span className="text-pink-700">AJ Pureskin Studio</span>
             </motion.h1>
 
             <motion.p
               variants={cardVariant}
               className="max-w-2xl text-sm text-slate-600 sm:text-base"
             >
-              Softskin.store is a Pakistan-based skincare and self-care store with thoughtfully selected essentials for everyday routines. We make shopping simple with clear product details, careful packing, reliable delivery, and helpful support.
+              AJ Pureskin Studio is a Pakistan-based beauty and skincare store behind Softskin.store. We bring together thoughtfully selected products for everyday self-care, with clear product details, careful packing, and friendly support to help you shop with confidence.
             </motion.p>
 
             <div className="mt-6 grid gap-6 md:grid-cols-3 lg:grid-cols-1">
               {[
                 {
-                  icon: <FaSearch className="h-4 w-4 text-emerald-700" />,
+                  icon: <FaSearch className="h-4 w-4 text-pink-700" />,
                   label: "Selection",
-                  title: "Skincare chosen with care",
-                  body: "We curate skincare and self-care essentials and share clear product details to support your routine.",
+                  title: "Beauty and skincare, chosen with care",
+                  body: "We select beauty and skincare essentials for everyday routines and provide clear product information to help you choose.",
                 },
                 {
-                  icon: <FaTruck className="h-4 w-4 text-emerald-700" />,
+                  icon: <FaTruck className="h-4 w-4 text-pink-700" />,
                   label: "Delivery",
                   title: "Packed & shipped with care",
                   body: "We pack each order carefully and share courier updates, so you know what to expect.",
                 },
                 {
-                  icon: <FaCode className="h-4 w-4 text-emerald-700" />,
+                  icon: <FaCode className="h-4 w-4 text-pink-700" />,
                   label: "Platform",
-                  title: "Built with modern tools",
-                  body: "Our store is built with Next.js, Prisma, PostgreSQL, and Supabase — to manage products, orders, and images reliably.",
+                  title: "Care for everyday confidence",
+                  body: "Our goal is simple: make it easier to discover beauty and skincare products that fit your personal routine.",
                 },
               ].map((card) => (
                 <motion.div
@@ -114,7 +114,7 @@ export default function AboutPage() {
                     <div className="flex h-9 w-9 items-center justify-center rounded-full bg-slate-900/5">
                       {card.icon}
                     </div>
-                    <p className="text-xs font-semibold uppercase text-emerald-700">
+                    <p className="text-xs font-semibold uppercase text-pink-700">
                       {card.label}
                     </p>
                   </div>
@@ -134,7 +134,7 @@ export default function AboutPage() {
               {/* premium background for transparent PNGs */}
               <div className="pointer-events-none absolute inset-0">
                 <div className="absolute -left-20 -top-20 h-64 w-64 rounded-full bg-slate-200/60 blur-3xl" />
-                <div className="absolute -right-20 -bottom-20 h-64 w-64 rounded-full bg-emerald-200/50 blur-3xl" />
+                <div className="absolute -right-20 -bottom-20 h-64 w-64 rounded-full bg-pink-200/50 blur-3xl" />
                 <div className="absolute inset-0 bg-gradient-to-br from-white/80 via-white/50 to-slate-50/70" />
               </div>
 
@@ -176,8 +176,8 @@ export default function AboutPage() {
                   >
                     <div className="relative aspect-square w-full overflow-hidden rounded-2xl bg-gradient-to-br from-white to-slate-50">
                       <Image
-                        src="/softskin-collection.svg"
-                        alt="Softskin.store skincare collection illustration"
+                        src="/softskin-logo.png"
+                        alt="AJ Pureskin Studio logo"
                         fill
                         priority
                         sizes="(max-width: 1024px) 90vw, 40vw"
@@ -186,7 +186,7 @@ export default function AboutPage() {
                     </div>
 
                     <div className="mt-3 flex items-center justify-between gap-2">
-                      <span className="rounded-full bg-emerald-50 px-3 py-1 text-[11px] font-semibold text-emerald-700">
+                      <span className="rounded-full bg-pink-50 px-3 py-1 text-[11px] font-semibold text-pink-700">
                         Daily skincare
                       </span>
                       <span className="text-[11px] font-medium text-slate-600">
@@ -215,8 +215,8 @@ export default function AboutPage() {
                   >
                     <div className="relative aspect-square w-full overflow-hidden rounded-2xl bg-gradient-to-br from-white to-slate-50">
                       <Image
-                        src="/softskin-collection.svg"
-                        alt="Skincare essentials for an everyday routine"
+                        src="/softskin-logo.png"
+                        alt="AJ Pureskin Studio beauty and skincare brand"
                         fill
                         priority
                         sizes="(max-width: 1024px) 70vw, 30vw"
@@ -237,7 +237,7 @@ export default function AboutPage() {
                   {/* little sparkle dot */}
                   <motion.div
                     aria-hidden
-                    className="pointer-events-none absolute left-[14%] top-[10%] h-3 w-3 rounded-full bg-emerald-400/80 shadow-[0_0_28px_rgba(16,185,129,0.55)]"
+                    className="pointer-events-none absolute left-[14%] top-[10%] h-3 w-3 rounded-full bg-pink-400/80 shadow-[0_0_28px_rgba(236,72,153,0.55)]"
                     animate={{ opacity: [0.35, 1, 0.35], scale: [1, 1.25, 1] }}
                     transition={{ duration: 2.4, repeat: Infinity, ease: EASE_IN_OUT }}
                   />
@@ -248,7 +248,7 @@ export default function AboutPage() {
                   <span className="rounded-full bg-white/70 px-3 py-1 font-semibold text-slate-800 ring-1 ring-slate-200/70">
                     Care for your everyday routine
                   </span>
-                  <span className="rounded-full bg-emerald-50 px-3 py-1 font-semibold text-emerald-700 ring-1 ring-emerald-200/70">
+                  <span className="rounded-full bg-pink-50 px-3 py-1 font-semibold text-pink-700 ring-1 ring-pink-200/70">
                     Thoughtful products, simple shopping
                   </span>
                 </div>
@@ -268,7 +268,7 @@ export default function AboutPage() {
         {/* soft background */}
         <div className="pointer-events-none absolute inset-0">
           <div className="absolute -left-24 -top-24 h-56 w-56 rounded-full bg-slate-200/50 blur-3xl" />
-          <div className="absolute -right-24 -bottom-24 h-56 w-56 rounded-full bg-emerald-200/40 blur-3xl" />
+          <div className="absolute -right-24 -bottom-24 h-56 w-56 rounded-full bg-pink-200/40 blur-3xl" />
           <div className="absolute inset-0 bg-gradient-to-br from-white via-white/60 to-slate-50/60" />
         </div>
 
@@ -283,7 +283,7 @@ export default function AboutPage() {
           <div className="mt-3 grid gap-4 text-sm text-slate-700 md:grid-cols-2">
             <motion.div variants={cardVariant} className="space-y-2">
               <div className="flex items-center gap-2">
-                <FaHandshake className="h-4 w-4 text-emerald-700" />
+                <FaHandshake className="h-4 w-4 text-pink-700" />
                 <h3 className="font-semibold text-slate-900">
                   Simple, clear ordering
                 </h3>
@@ -297,7 +297,7 @@ export default function AboutPage() {
 
             <motion.div variants={cardVariant} className="space-y-2">
               <div className="flex items-center gap-2">
-                <FaUserFriends className="h-4 w-4 text-emerald-700" />
+                <FaUserFriends className="h-4 w-4 text-pink-700" />
                 <h3 className="font-semibold text-slate-900">
                   Real support (no bots)
                 </h3>
