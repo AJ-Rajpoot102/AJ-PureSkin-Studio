@@ -3,7 +3,7 @@
 import { storeConfig } from "@/lib/store-config";
 import Link from "next/link";
 import { FaFacebook, FaInstagram, FaWhatsapp } from "react-icons/fa";
-import { FaTiktok } from "react-icons/fa6";
+
 
 // ✅ Softskin.store contact (Pakistan)
 const DISPLAY_PHONE = storeConfig.phone;
@@ -16,7 +16,7 @@ const EMAIL_LINK = `mailto:${EMAIL}`;
 // ✅ Social links
 const FACEBOOK_LINK = storeConfig.facebook;
 const INSTAGRAM_LINK = storeConfig.instagram;
-const TIKTOK_LINK = storeConfig.tiktok;
+
 
 // (Optional) Your portfolio
 const PORTFOLIO_URL = "https://www.salmandeveloper.xyz/";
@@ -37,7 +37,7 @@ export function Footer() {
               Softskin.store
             </p>
             <p className="max-w-sm text-sm leading-relaxed text-slate-600">
-              Skincare and self-care essentials, with clear product details, order updates, and support across Pakistan.
+              AJ Pureskin Studio offers thoughtfully selected beauty and skincare essentials, clear product details, and friendly customer support.
             </p>
 
             {/* Social */}
@@ -66,15 +66,7 @@ export function Footer() {
                   <FaInstagram className="h-4 w-4" />
                 </a>
 
-                <a
-                  href={TIKTOK_LINK}
-                  target="_blank"
-                  rel="noreferrer"
-                  aria-label="Visit our TikTok profile"
-                  className="flex h-10 w-10 items-center justify-center rounded-full border border-slate-200 bg-white/70 text-slate-800 shadow-sm backdrop-blur transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md active:scale-95"
-                >
-                  <FaTiktok className="h-4 w-4" />
-                </a>
+            </a>
 
                 <a
                   href={WHATSAPP_LINK}
@@ -145,7 +137,7 @@ export function Footer() {
                     href={WHATSAPP_LINK}
                     target="_blank"
                     rel="noreferrer"
-                    className="text-slate-600 hover:text-emerald-700 transition-colors"
+                    className="text-slate-600 hover:text-pink-700 transition-colors"
                   >
                     WhatsApp: {DISPLAY_PHONE}
                   </a>

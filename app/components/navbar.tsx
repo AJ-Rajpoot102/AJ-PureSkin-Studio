@@ -183,10 +183,10 @@ export function Navbar() {
       <div className="store-header-row relative mx-auto flex h-18 max-w-7xl items-center justify-between gap-2 px-4 sm:h-20 sm:gap-4 sm:px-6 lg:px-8">
         {/* Brand */}
         <Link href="/" className="flex min-w-0 items-center gap-2 sm:gap-3">
-          <div className="relative h-9 w-9 shrink-0 sm:h-11 sm:w-11">
+          <div className="relative h-11 w-11 shrink-0 sm:h-14 sm:w-14">
             <Image
-              src="/store-logo.svg"
-              alt="Softskin.store logo"
+              src="/softskin-logo.png"
+              alt="AJ Pureskin Studio logo"
               fill
               className="object-contain transition-transform duration-300 group-hover:scale-105"
               priority
@@ -197,7 +197,7 @@ export function Navbar() {
               Softskin.store
             </p>
             <p className="store-tagline hidden text-xs text-slate-500 md:block">
-              Skincare • simple routines
+              Beauty & skincare
             </p>
           </div>
         </Link>
@@ -212,7 +212,7 @@ export function Navbar() {
                 <span
                   className={
                     "absolute -left-1 top-1/2 hidden h-2 w-2 -translate-y-1/2 rounded-full xl:block transition-all " +
-                    (active ? "bg-emerald-500" : "bg-transparent")
+                    (active ? "bg-pink-500" : "bg-transparent")
                   }
                 />
                 {Icon ? <Icon className="h-4 w-4" /> : null}

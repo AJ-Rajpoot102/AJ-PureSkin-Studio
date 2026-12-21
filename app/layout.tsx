@@ -9,10 +9,10 @@ export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
   title: {
-    default: "Softskin.store",
+    default: "AJ Pureskin Studio | Softskin.store",
     template: "%s • Softskin.store",
   },
-  description: "Softskin.store — skincare and self-care essentials for your everyday routine.",
+  description: "Softskin.store by AJ Pureskin Studio — thoughtfully selected skincare and beauty essentials for your everyday care.",
   applicationName: "Softskin.store",
   keywords: [
     "Softskin.store",
@@ -26,12 +26,12 @@ export const metadata: Metadata = {
   ],
   metadataBase: siteUrl(process.env.NEXT_PUBLIC_SITE_URL), // change to your real domain later
   icons: {
-    icon: "/favicon.svg",
-    shortcut: "/favicon.svg",
+    icon: "/softskin-logo.png",
+    shortcut: "/softskin-logo.png",
   },
   openGraph: {
-    title: "Softskin.store",
-    description: "Softskin.store — skincare and self-care essentials for your everyday routine.",
+    title: "AJ Pureskin Studio | Softskin.store",
+    description: "Softskin.store by AJ Pureskin Studio — thoughtfully selected skincare and beauty essentials for your everyday care.",
     type: "website",
     siteName: "Softskin.store",
     images: [
@@ -45,8 +45,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Softskin.store",
-    description: "Softskin.store — skincare and self-care essentials for your everyday routine.",
+    title: "AJ Pureskin Studio | Softskin.store",
+    description: "Softskin.store by AJ Pureskin Studio — thoughtfully selected skincare and beauty essentials for your everyday care.",
     images: ["/og.png"], // optional
   },
 };

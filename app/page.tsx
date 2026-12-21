@@ -53,7 +53,7 @@ export default async function HomePage() {
       >
         <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
           <div>
-            <p className="text-xs font-semibold uppercase text-emerald-700">
+            <p className="text-xs font-semibold uppercase text-pink-700">
               How Softskin.store works
             </p>
             <h2 className="text-lg sm:text-xl font-bold text-slate-900">
@@ -74,7 +74,7 @@ export default async function HomePage() {
                 <FaSearch />
               </div>
               <div>
-                <p className="text-[11px] font-semibold uppercase text-emerald-700">
+                <p className="text-[11px] font-semibold uppercase text-pink-700">
                   1 · Product selection
                 </p>
                 <h3 className="text-sm font-semibold text-slate-900">
@@ -95,7 +95,7 @@ export default async function HomePage() {
                 <FaBoxOpen />
               </div>
               <div>
-                <p className="text-[11px] font-semibold uppercase text-emerald-700">
+                <p className="text-[11px] font-semibold uppercase text-pink-700">
                   2 · Order & payment
                 </p>
                 <h3 className="text-sm font-semibold text-slate-900">
@@ -117,7 +117,7 @@ export default async function HomePage() {
                 <FaTruck />
               </div>
               <div>
-                <p className="text-[11px] font-semibold uppercase text-emerald-700">
+                <p className="text-[11px] font-semibold uppercase text-pink-700">
                   3 · Delivery & support
                 </p>
                 <h3 className="text-sm font-semibold text-slate-900">
@@ -135,7 +135,7 @@ export default async function HomePage() {
 
         <div className="mt-4 flex flex-wrap items-center justify-between gap-2 border-t border-slate-200/60 pt-3">
           <div className="flex items-center gap-2 text-xs sm:text-sm text-slate-600">
-            <MdOutlinePayment className="h-4 w-4 text-emerald-700" />
+            <MdOutlinePayment className="h-4 w-4 text-pink-700" />
             <span>COD & EasyPaisa available for orders in Pakistan.</span>
           </div>
 
