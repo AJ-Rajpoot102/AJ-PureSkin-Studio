@@ -185,7 +185,7 @@ export function Navbar() {
         <Link href="/" className="flex min-w-0 items-center gap-2 sm:gap-3">
           <div className="relative h-11 w-11 shrink-0 sm:h-14 sm:w-14">
             <Image
-              src="/softskin-logo.png"
+              src="/softskin-logo.svg"
               alt="AJ Pureskin Studio logo"
               fill
               className="object-contain transition-transform duration-300 group-hover:scale-105"
