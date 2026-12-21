@@ -176,7 +176,7 @@ export default function AboutPage() {
                   >
                     <div className="relative aspect-square w-full overflow-hidden rounded-2xl bg-gradient-to-br from-white to-slate-50">
                       <Image
-                        src="/softskin-logo.png"
+                        src="/softskin-logo.svg"
                         alt="AJ Pureskin Studio logo"
                         fill
                         priority
@@ -215,7 +215,7 @@ export default function AboutPage() {
                   >
                     <div className="relative aspect-square w-full overflow-hidden rounded-2xl bg-gradient-to-br from-white to-slate-50">
                       <Image
-                        src="/softskin-logo.png"
+                        src="/softskin-logo.svg"
                         alt="AJ Pureskin Studio beauty and skincare brand"
                         fill
                         priority
